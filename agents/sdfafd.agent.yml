@@ -1,0 +1,12 @@
+name: sdfafd
+model: ''
+system_instructions: sdf
+tools: []
+max_tool_calls: 10
+max_tool_concurrency: 5
+context: null
+tests: []
+description: sdf
+public: true
+retrieval: null
+reasoning: null

@@ -1,0 +1,14 @@
+defaults: null
+models:
+- vendor: openai
+  name: OPENAI_1
+  model_ref: gpt-4o
+  key_var: OPENAI_1_API_KEY
+databases:
+- name: BIGQUERY_1
+  type: bigquery
+  key_path: bigquery.json
+  dataset: null
+  datasets: {}
+  dry_run_limit: null
+builder_agent: null
